@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Aurora</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+<style>
+
+/* общий стиль */
+
+body{
+background: #501818;
+margin:0;
+font-family:Arial;
+color:#333;
+}
+
+header{
+background-image:url("headerpic.jpeg");
+background-size:cover;
+background-position:center;
+background-blend-mode:darken;
+padding:70px;
+text-align:center;
+}
+
+header h1{
+font-family: 'Playfair Display', serif;
+font-size:50px;
+letter-spacing:2px;
+color:white;
+text-shadow:2px 2px 6px black;
+}
+
+nav{
+background:#333;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-family: 'Playfair Display', serif;
+margin:15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+main{
+padding:30px;
+height:15%;
+}
+
+.block{
+background:white;
+padding:20px;
+margin-bottom:30px;
+font-family: 'Playfair Display', serif;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+height: auto;
+display:flex;
+justify-content: center;
+}
+
+
+.food{
+margin-right:20px;
+border-radius:10px;
+border:2px solid #ccc;
+height:100px;
+}
+
+.food:hover{
+border:2px solid gold;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+font-family: 'Playfair Display', serif;
+}
+
+th{
+background:#333;
+color:white;
+font-family: 'Playfair Display', serif;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+height:auto;
+}
+
+button{
+background:#222;
+color:white;
+border:none;
+padding:10px 20px;
+}
+
+button:hover{
+background:gold;
+color:black;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Restaurant Aurora</h1>
+
+</header>
+
+<nav>
+
+<a href="#about">О нас</a>
+<a href="#menu">Меню</a>
+<a href="#gallery">Галерея</a>
+<a href="#contact">Контакты</a>
+
+</nav>
+
+<main>
+
+
+<div id="about" class="block">
+
+<h2>О нашем ресторане</h2>
+
+<img class="food" src="restaurant2.jpeg" alt="restaurant">
+
+<p>
+Наш ресторан предлагает авторскую кухню и атмосферу
+элегантного роскошного пространства. Мы являемся официальными дистрибьюторами сети "Aurora" на территории Республики Казахстан.
+</p>
+
+<p>
+Мы используем только премиальные продукты
+и современные методы приготовления. Наша еда обязательно Вас впечатлит.
+</p>
+
+</div>
+
+</div>
+
+<div id="menu" class="block">
+
+<h2>Меню</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+
+<tr>
+<th>Блюдо</th>
+<th>Описание</th>
+<th>Цена</th>
+</tr>
+
+<tr>
+<td>Стейк Рибай</td>
+<td>Сочный мраморный стейк средней прожарки, подается с ароматным сливочным соусом и свежими травами.</td>
+<td>12 000 ₸</td>
+</tr>
+
+<tr>
+<td>Лосось на гриле</td>
+<td>Нежное филе лосося, приготовленное на гриле, подается с лимонным соусом и овощами на пару.</td>
+<td>9 500 ₸</td>
+</tr>
+
+<tr>
+<td>Тальятелле с трюфелем</td>
+<td>Домашняя паста тальятелле в сливочном соусе с ароматом черного трюфеля и пармезаном.</td>
+<td>8 500 ₸</td>
+</tr>
+
+<tr>
+<td>Утиная грудка</td>
+<td>Нежная утиная грудка с карамелизированной корочкой, подается с ягодным соусом и картофельным пюре.</td>
+<td>10 500 ₸</td>
+</tr>
+
+<tr>
+<td>Салат с креветками</td>
+<td>Свежие листья салата, тигровые креветки, авокадо и лёгкая цитрусовая заправка.</td>
+<td>7 000 ₸</td>
+</tr>
+
+<tr>
+<td>Сырная тарелка</td>
+<td>Ассорти выдержанных европейских сыров с медом, орехами и виноградом.</td>
+<td>6 500 ₸</td>
+</tr>
+
+<tr>
+<td>Шоколадный фондан</td>
+<td>Теплый шоколадный десерт с жидкой серединой, подается с шариком ванильного мороженого.</td>
+<td>4 500 ₸</td>
+</tr>
+
+<tr>
+<td>Тирамису</td>
+<td>Классический итальянский десерт из нежного крема маскарпоне, кофе и бисквита савоярди.</td>
+<td>4 000 ₸</td>
+</tr>
+
+<tr>
+<td>Лимонад авторский</td>
+<td>Освежающий напиток из свежих цитрусовых, мяты и натурального сиропа.</td>
+<td>2 000 ₸</td>
+</tr>
+
+<tr>
+<td>Эспрессо</td>
+<td>Насыщенный итальянский кофе с густой ароматной пенкой.</td>
+<td>1 500 ₸</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<div id="gallery" class="block">
+
+<h2>Галерея</h2>
+
+<img class="food" src="steak.jpeg" alt="фото еды">
+<img class="food" src="meal.jpeg" alt="фото блюда">
+<img class="food" src="restaurant.jpeg" alt="фото ресторана">
+<img class="food" src="blurry.jpeg" alt="фото ресторана">
+<img class="food" src="dessert.jpeg" alt="десерт">
+
+
+</div>
+
+</div>
+
+<div id="contact" class="block">
+
+<h2>Бронирование</h2>
+
+<form>
+
+<label>Имя</label>
+<input type="text">
+
+<label>Фамилия</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Телефон</label>
+<input type="tel">
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</main>
+
+<footer>
+<p>   Наши контакты: <br>
++7 747 546 72 38<br>
+    Почта:<br>
+yasminatasenova05@gmail.com<br>
+Website created by: first-year student Tassenova Yasmina
+</p>
+<p>© 2026 Restaurant Aurora</p>
+
+<audio controls>
+<source src="music.mp3">
+</audio>
+
+</footer>
+
+</body>
+</html>
